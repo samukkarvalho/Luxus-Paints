@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luxus Paints — Premium American Paints</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">
+      <img src="logo.png" alt="Luxus Paints" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+      <div class="logo-text-wrapper" style="display:none;">
+        <span class="logo-main">LUXUS</span>
+        <div class="logo-divider-line"></div>
+        <span class="logo-sub">PAINTS</span>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about" data-en="About" data-pt="Sobre">About</a></li>
+      <li><a href="#collections" data-en="Collections" data-pt="Coleções">Collections</a></li>
+      <li><a href="#services" data-en="Services" data-pt="Serviços">Services</a></li>
+      <li><a href="#contact" data-en="Contact" data-pt="Contato">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-toggle">
+        <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+        <span class="lang-divider">|</span>
+        <button class="lang-btn" id="btn-pt" onclick="setLang('pt')">PT</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="color-swatch swatch-1"></div>
+      <div class="color-swatch swatch-2"></div>
+      <div class="color-swatch swatch-3"></div>
+    </div>
+    <div class="hero-line"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow" data-en="Premium American Paints" data-pt="Tintas Americanas Premium">Premium American Paints</p>
+      <h1 class="hero-title">
+        <span class="line-1" data-en="Color is the" data-pt="A cor é a">Color is the</span>
+        <span class="line-2 italic" data-en="soul of space." data-pt="alma do espaço.">soul of space.</span>
+      </h1>
+      <p class="hero-desc" data-en="Crafted for those who believe walls tell stories. Luxus Paints brings extraordinary color to extraordinary homes." data-pt="Criada para quem acredita que paredes contam histórias. Luxus Paints traz cores extraordinárias para lares extraordinários.">
+        Crafted for those who believe walls tell stories. Luxus Paints brings extraordinary color to extraordinary homes.
+      </p>
+      <div class="hero-cta">
+        <a href="#collections" class="btn-primary" data-en="Explore Collections" data-pt="Ver Coleções">Explore Collections</a>
+        <a href="#contact" class="btn-outline" data-en="Get a Quote" data-pt="Solicitar Orçamento">Get a Quote</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      <span class="scroll-text" data-en="SCROLL" data-pt="ROLAR">SCROLL</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>INTERIOR ✦ EXTERIOR ✦ CUSTOM COLORS ✦ ECO-FRIENDLY ✦ PREMIUM FINISH ✦ MADE IN USA ✦ INTERIOR ✦ EXTERIOR ✦ CUSTOM COLORS ✦ ECO-FRIENDLY ✦ PREMIUM FINISH ✦ MADE IN USA ✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image">
+      <div class="about-img-block"></div>
+      <div class="about-stat">
+        <span class="stat-num">40+</span>
+        <span class="stat-label" data-en="Years of Excellence" data-pt="Anos de Excelência">Years of Excellence</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-eyebrow" data-en="Our Story" data-pt="Nossa História">Our Story</p>
+      <h2 data-en="Paint that speaks louder than words." data-pt="Tinta que fala mais alto que palavras.">Paint that speaks louder than words.</h2>
+      <p data-en="Founded in New York, Luxus Paints has been defining American interiors since 1984. We combine advanced chemistry with timeless artistry to produce paints that are as durable as they are beautiful." data-pt="Fundada em Nova York, a Luxus Paints vem definindo interiores americanos desde 1984. Combinamos química avançada com arte atemporal para produzir tintas tão duráveis quanto belas.">
+        Founded in New York, Luxus Paints has been defining American interiors since 1984. We combine advanced chemistry with timeless artistry to produce paints that are as durable as they are beautiful.
+      </p>
+      <p data-en="Every shade in our collection is tested for thousands of hours — because your space deserves nothing less than perfection." data-pt="Cada cor da nossa coleção é testada por milhares de horas — porque o seu espaço merece nada menos do que a perfeição.">
+        Every shade in our collection is tested for thousands of hours — because your space deserves nothing less than perfection.
+      </p>
+      <a href="#collections" class="btn-primary" data-en="View Our Products" data-pt="Ver Nossos Produtos">View Our Products</a>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS -->
+  <section class="collections" id="collections">
+    <div class="collections-header">
+      <p class="section-eyebrow" data-en="Our Collections" data-pt="Nossas Coleções">Our Collections</p>
+      <h2 data-en="Curated palettes for every vision." data-pt="Paletas curadas para cada visão.">Curated palettes for every vision.</h2>
+    </div>
+    <div class="collections-grid">
+      <div class="col-card col-card--large">
+        <div class="col-card-bg" style="background: linear-gradient(135deg, #2C3E50, #4A5568);"></div>
+        <div class="col-card-info">
+          <h3 data-en="Midnight Series" data-pt="Série Meia-Noite">Midnight Series</h3>
+          <p data-en="Deep, enveloping tones for dramatic interiors." data-pt="Tons profundos para interiores dramáticos.">Deep, enveloping tones for dramatic interiors.</p>
+          <span class="col-card-count">18 <span data-en="shades" data-pt="cores">shades</span></span>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-card-bg" style="background: linear-gradient(135deg, #F7E7CE, #E8C49A);"></div>
+        <div class="col-card-info">
+          <h3 data-en="Ivory & Cream" data-pt="Marfim & Creme">Ivory & Cream</h3>
+          <p data-en="Warm neutrals that breathe elegance." data-pt="Neutros quentes que respiram elegância.">Warm neutrals that breathe elegance.</p>
+          <span class="col-card-count">24 <span data-en="shades" data-pt="cores">shades</span></span>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-card-bg" style="background: linear-gradient(135deg, #8B4513, #A0522D);"></div>
+        <div class="col-card-info col-card-info--light">
+          <h3 data-en="Terracotta Earth" data-pt="Terra Terracota">Terracotta Earth</h3>
+          <p data-en="Grounded, organic tones inspired by the land." data-pt="Tons orgânicos inspirados na terra.">Grounded, organic tones inspired by the land.</p>
+          <span class="col-card-count">16 <span data-en="shades" data-pt="cores">shades</span></span>
+        </div>
+      </div>
+      <div class="col-card">
+        <div class="col-card-bg" style="background: linear-gradient(135deg, #B8D4C8, #7FB3A5);"></div>
+        <div class="col-card-info">
+          <h3 data-en="Coastal Sage" data-pt="Sálvia Costeira">Coastal Sage</h3>
+          <p data-en="Soft greens and blues for calming spaces." data-pt="Verdes e azuis suaves para ambientes tranquilos.">Soft greens and blues for calming spaces.</p>
+          <span class="col-card-count">22 <span data-en="shades" data-pt="cores">shades</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-header">
+      <p class="section-eyebrow" data-en="What We Offer" data-pt="O Que Oferecemos">What We Offer</p>
+      <h2 data-en="More than paint. A complete experience." data-pt="Mais que tinta. Uma experiência completa.">More than paint. A complete experience.</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="service-icon">◈</div>
+        <h3 data-en="Color Consultation" data-pt="Consultoria de Cores">Color Consultation</h3>
+        <p data-en="Work with our expert colorists to find the perfect palette for your space." data-pt="Trabalhe com nossos coloristas especialistas para encontrar a paleta perfeita.">Work with our expert colorists to find the perfect palette for your space.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">◈</div>
+        <h3 data-en="Custom Mixing" data-pt="Mistura Personalizada">Custom Mixing</h3>
+        <p data-en="Can't find your exact shade? We'll create it. Over 10,000 custom colors available." data-pt="Não encontrou sua cor? A gente cria. Mais de 10.000 cores personalizadas disponíveis.">Can't find your exact shade? We'll create it. Over 10,000 custom colors available.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">◈</div>
+        <h3 data-en="Eco-Certified" data-pt="Eco Certificado">Eco-Certified</h3>
+        <p data-en="All our formulas are low-VOC, non-toxic, and certified by GreenGuard Gold." data-pt="Todas as nossas fórmulas são de baixo COV, atóxicas e certificadas pelo GreenGuard Gold.">All our formulas are low-VOC, non-toxic, and certified by GreenGuard Gold.</p>
+      </div>
+      <div class="service-item">
+        <div class="service-icon">◈</div>
+        <h3 data-en="Nationwide Delivery" data-pt="Entrega Nacional">Nationwide Delivery</h3>
+        <p data-en="Fast, reliable shipping across all 50 states. Free delivery over $150." data-pt="Entrega rápida e confiável em todo o território. Frete grátis acima de $150.">Fast, reliable shipping across all 50 states. Free delivery over $150.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <p class="section-eyebrow" data-en="Get In Touch" data-pt="Entre em Contato">Get In Touch</p>
+        <h2 data-en="Let's transform your space together." data-pt="Vamos transformar seu espaço juntos.">Let's transform your space together.</h2>
+        <p data-en="Whether you need a gallon or a truckload, our team is ready to help. Reach out for quotes, consultations, or just to talk color." data-pt="Seja um litro ou uma carrada, nossa equipe está pronta para ajudar. Entre em contato para orçamentos, consultas ou só para falar sobre cores.">
+          Whether you need a gallon or a truckload, our team is ready to help. Reach out for quotes, consultations, or just to talk color.
+        </p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="c-icon">✉</span>
+            <span>hello@luxuspaints.com</span>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">✆</span>
+            <span>+1 (800) 589-7742</span>
+          </div>
+          <div class="contact-item">
+            <span class="c-icon">◎</span>
+            <span>New York, NY — USA</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <div class="form-group">
+          <input type="text" placeholder=" " id="name" required>
+          <label for="name" data-en="Full Name" data-pt="Nome Completo">Full Name</label>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder=" " id="email" required>
+          <label for="email" data-en="Email Address" data-pt="Endereço de Email">Email Address</label>
+        </div>
+        <div class="form-group">
+          <select id="service">
+            <option value="" disabled selected data-en="Select a Service" data-pt="Selecione um Serviço">Select a Service</option>
+            <option value="consultation" data-en="Color Consultation" data-pt="Consultoria de Cores">Color Consultation</option>
+            <option value="quote" data-en="Request a Quote" data-pt="Solicitar Orçamento">Request a Quote</option>
+            <option value="custom" data-en="Custom Color" data-pt="Cor Personalizada">Custom Color</option>
+            <option value="other" data-en="Other" data-pt="Outro">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <textarea placeholder=" " id="message" rows="4"></textarea>
+          <label for="message" data-en="Your Message" data-pt="Sua Mensagem">Your Message</label>
+        </div>
+        <button type="submit" class="btn-primary full-width" data-en="Send Message" data-pt="Enviar Mensagem">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <img src="logo.png" alt="Luxus Paints" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'" style="height:56px;">
+          <div class="logo-text-wrapper" style="display:none;">
+            <span class="logo-main">LUXUS</span>
+            <div class="logo-divider-line"></div>
+            <span class="logo-sub">PAINTS</span>
+          </div>
+        </div>
+        <p data-en="Premium American Paints since 1984." data-pt="Tintas Americanas Premium desde 1984.">Premium American Paints since 1984.</p>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Company" data-pt="Empresa">Company</h4>
+        <a href="#about" data-en="About Us" data-pt="Sobre Nós">About Us</a>
+        <a href="#collections" data-en="Collections" data-pt="Coleções">Collections</a>
+        <a href="#services" data-en="Services" data-pt="Serviços">Services</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-en="Support" data-pt="Suporte">Support</h4>
+        <a href="#contact" data-en="Contact" data-pt="Contato">Contact</a>
+        <a href="#" data-en="Find a Store" data-pt="Encontrar Loja">Find a Store</a>
+        <a href="#" data-en="Color Visualizer" data-pt="Visualizador de Cores">Color Visualizer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Luxus Paints. <span data-en="All rights reserved." data-pt="Todos os direitos reservados.">All rights reserved.</span></p>
+      <div class="footer-lang">
+        <button onclick="setLang('en')" data-en="English" data-pt="English">English</button>
+        <span>|</span>
+        <button onclick="setLang('pt')" data-en="Português" data-pt="Português">Português</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
